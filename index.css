@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  padding: 0 1.5rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+main {
+  display: grid;
+  gap: 5rem;
+}
+
+.parties {
+  display: grid;
+  gap: 2ch;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.parties a {
+  display: block;
+  border: 2px solid #ccc;
+  border-radius: 0.25rem;
+  padding: 1ch;
+  text-decoration: none;
+  color: black;
+}
+
+.parties a:hover {
+  background: #d6d5d5;
+  font-style: italic;
+}
+
+.parties li.selected {
+  font-weight: bold;
+  font-style: italic;
+}
+
+@media (width >= 600px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
